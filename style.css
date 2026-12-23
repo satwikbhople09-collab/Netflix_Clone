@@ -51,7 +51,7 @@ nav button {
 
 .hero {
     font-family: 'Martel Sans', sans-serif;
-    height: 100%;
+    height: calc(100% - 90px);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -59,9 +59,11 @@ nav button {
     color: white;
     position: relative;
     gap: 20px;
+    padding: 0 30px;
+    text-align: center;
 }
 
-.hero :first-child {
+.hero> :first-child {
     font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
     font-weight: 700;
     font-size: 48px;
@@ -70,7 +72,7 @@ nav button {
     color: #FFFFFF;
 }
 
-.hero :nth-child(2) {
+.hero> :nth-child(2) {
     font-weight: 500;
     font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
     font-size: 20px;
@@ -78,10 +80,58 @@ nav button {
     color: #FFFFFF; 
 }
 
-.hero :nth-child(3) {
+.hero> :nth-child(3) {
     font-weight: 400;
     font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
     font-size: 16px;
     line-height: 24px;
     color: #FFFFFF;
 }
+
+.seperation {
+    height: 7px;
+    background-color: rgb(55, 55, 55);
+}
+
+.btn {
+    padding: 3px 8px;
+    font-weight: 400;
+    color: white;
+    background-color: rgba(248, 243, 243, 0.021);
+    border-radius: 4px;
+    border: 1px solid rgba(134, 131, 131, 0.621);
+    cursor: pointer;
+
+}
+
+.btn-red {
+    background-color: red;
+    color: white;
+    padding: 3px 24px;
+    font-size: 20px;
+    border-radius: 4px;
+    font-weight: 400;
+}
+
+.btn-red-sm {
+    background-color: red;
+    color: rgb(255, 255, 255);
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+.main input {
+    padding: 7px 101px 8px 14px;
+    color: white;
+    font-size: 12px;
+    border-radius: 4px;
+    background-color: rgba(23, 23, 23, 0.7);
+    border: 1px solid rgba(246, 238, 238, 0.5);
+}
+
+
